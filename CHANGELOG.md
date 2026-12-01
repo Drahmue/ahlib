@@ -2,12 +2,14 @@
 
 > **📖 API Documentation**: For complete function reference and usage examples, see [Standardfunktionen_aktuell.md](Standardfunktionen_aktuell.md)
 
-## [Unreleased] - 2025-01-03
+## [1.0.1] - 2026-12-01
 
-### Fixes (2026-12-01)
+### Fixes
 
 #### `is_file_open_windows()`
 - ✅ **In Excel geöffnete Dateien werden als gesperrt erkannt**: `PermissionError` beim Öffnen gibt jetzt `True` zurück statt einen `RuntimeError` auszulösen. `files_availability_check()` meldet dann „Datei ist gesperrt“, statt das aufrufende Programm mit einem Traceback abzubrechen.
+
+## [Unreleased] - 2025-01-03
 
 ### Enhanced Export Functions
 

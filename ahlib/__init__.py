@@ -9,7 +9,7 @@ New in v1.0.0: Advanced logging functionality alongside traditional screen_and_l
 
 from .ahlib import *
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 __author__ = "Account Statements Team"
 
 # Explicitly export advanced logging functions for better IDE support

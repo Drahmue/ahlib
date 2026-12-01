@@ -6,7 +6,7 @@ with open("requirements.txt", "r", encoding="utf-8") as fh:
 
 setup(
     name="ahlib",
-    version="1.0.0",
+    version="1.0.1",
     author="Account Statements Team",
     description="Standard library for DataFrame operations, Excel file handling, and system utilities",
     packages=find_packages(),
