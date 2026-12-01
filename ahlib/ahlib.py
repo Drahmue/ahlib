@@ -502,6 +502,9 @@ def is_file_open_windows(file_path):
                 return False
             except IOError:
                 return True
+    except PermissionError:
+        # Excel & Co. sperren die Datei bereits beim Öffnen -> open() schlägt fehl
+        return True
     except Exception as e:
         raise RuntimeError(f"Ein unerwarteter Fehler ist aufgetreten: {e}")
 

@@ -4,6 +4,11 @@
 
 ## [Unreleased] - 2025-01-03
 
+### Fixes (2026-12-01)
+
+#### `is_file_open_windows()`
+- ✅ **In Excel geöffnete Dateien werden als gesperrt erkannt**: `PermissionError` beim Öffnen gibt jetzt `True` zurück statt einen `RuntimeError` auszulösen. `files_availability_check()` meldet dann „Datei ist gesperrt“, statt das aufrufende Programm mit einem Traceback abzubrechen.
+
 ### Enhanced Export Functions
 
 #### `export_df_to_parquet()` - Lines 14-63
